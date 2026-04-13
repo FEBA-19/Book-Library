@@ -22,3 +22,6 @@
 .footer-link:hover {
   text-decoration: underline;
 }
+.size{
+  height: 50vh;
+}

@@ -169,7 +169,7 @@ readingList=()=>{
 function viewRlist(){
   let list = JSON.parse(localStorage.getItem("rlist"))
   if (!list || list.length==0) {
-  page2.innerHTML = `<h2 class="text-center mt-5 pt-5"><i class="text-purple">No books added!!</i></h2>`
+  page2.innerHTML = `<div class="size d-flex justify-content-center align-items-center"><h2><i class="text-purple">No books added!!</i></h2></div>`
   return
 }
   list.forEach((data,index)=>{
