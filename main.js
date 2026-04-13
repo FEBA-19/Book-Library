@@ -181,8 +181,8 @@ function viewRlist(){
             <div class="d-flex justify-content-around flex-wrap p-5">
                 <div>
                     <h4>Book Title: ${data.title}</h4>
-                    <h5>Author: ${data.author_name}</h5>
-                    <h6>First published year: ${data.first_publish_year}</h6>
+                    <h4>Author: ${data.author_name}</h4>
+                    <h4>First published year: ${data.first_publish_year}</h4>
                 </div>
                 <div class="mt-3"><img class="rounded" width="250px" height="250px" src="${images}" alt="no image"></div>
             </div>
