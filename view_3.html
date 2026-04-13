@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Library</title>
+    <!-- BOOTSTRAP LINK -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- CSS Link -->
+     <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-secondary-subtle">
+<!-- Bootstrap Script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<!-- Navigation-->
+              <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container px-4 px-lg-5">
+            <a class="navbar-brand" href="#!">Book Library</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4">
+                    <li class="nav-item"><a onclick="window.location.href='index.html'" class="nav-link active" aria-current="page" href="#home">Home</a></li>
+                    <li class="nav-item"><a onclick="window.location.href='view_2.html'" class="nav-link active" href="#readinglist">ReadingList</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active dropdown-toggle" id="navbarDropdown" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Categories</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a onclick="goToCategory('bestseller')" class="dropdown-item text-purple" href="#!">BestSellers</a></li>
+                            <li><hr class="dropdown-divider"/></li>
+                            <li><a onclick="goToCategory('fiction')" class="dropdown-item text-purple" href="#!">Fiction</a></li>
+                            <li><hr class="dropdown-divider"/></li>
+                            <li><a onclick="goToCategory('horror')" class="dropdown-item text-purple" href="#!">Horror</a></li>
+                            <li><hr class="dropdown-divider"/></li>
+                            <li><a onclick="goToCategory('thriller')" class="dropdown-item text-purple" href="#!">Investigation Thrillers</a></li>
+                            <li><hr class="dropdown-divider"/></li>
+                            <li><a onclick="goToCategory('kids')" class="dropdown-item text-purple" href="#!">Kids</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+              </nav>
+<div id="read_book" class="container text-purple fw-bolder mt-5 pt-5">
+    
+</div>
+<!-- Footer-->
+    <footer class="bg-purple text-white pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Book Library</h5>
+        <p class="text-light">
+          Discover, explore, and save your favorite books. Build your own reading journey with us.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="view_2.html" class="footer-link">Reading List</a></li>
+          <li><a href="#" onclick="searchButton('fiction')" class="footer-link">Fiction</a></li>
+          <li><a href="#" onclick="searchButton('horror')" class="footer-link">Horror</a></li>
+          <li><a href="#" onclick="searchButton('bestsellers')" class="footer-link">Bestsellers</a></li>
+          <li><a href="#" onclick="searchButton('thrillers')" class="footer-link">Investigation Thillers</a></li>
+          <li><a href="#" onclick="searchButton('kids')" class="footer-link">Kids</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact / Social -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Connect</h5>
+        <p>Email: booklibrary@email.com</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="footer-link">Instagram</a>
+          <a href="#" class="footer-link">Twitter</a>
+          <a href="#" class="footer-link">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <hr class="border-light" />
+    <p class="text-center mb-0">
+      © 2026 Book Library | All Rights Reserved
+    </p>
+  </div>
+</footer>
+</body>
+<script src="main.js"></script>
+<script>
+    window.onload=()=>{
+        readdisplay()
+    }
+</script>
+</html>

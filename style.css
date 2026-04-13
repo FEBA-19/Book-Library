@@ -1,0 +1,24 @@
+.btn-purple {
+  background-color: purple;
+  color: white;
+  border: none;
+}
+
+.btn-purple:hover {
+  background-color: rgb(194, 187, 187); /* nicer purple shade */
+  color: purple;
+}
+.bg-purple{
+  background-color: rgb(104, 80, 126);
+}
+.text-purple{
+  color: purple;
+}
+.footer-link {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
